@@ -1,4 +1,4 @@
-<h1>Hii 👋 I'm Vinay Rajak</h1>
+<h1>Hii 👋 I'm Vinay Kumar Rajak</h1>
 
 ## 💫 About Me:
 - 🎯 **Digital Marketer & AI Automation Engineer** — combining growth & content marketing with full-stack software engineering.
